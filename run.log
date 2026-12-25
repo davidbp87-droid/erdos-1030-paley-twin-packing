@@ -1,0 +1,68 @@
+{
+  "paley": [
+    {
+      "q": 37,
+      "k": 5,
+      "edges": 333,
+      "num_K_km1": 555,
+      "num_K_k": 0,
+      "num_indep_km1": 555,
+      "num_indep_k": 0,
+      "edges_not_in_K_km1": 0,
+      "omega": 4,
+      "alpha": 4,
+      "optimal_S_example": [
+        14,
+        28,
+        34,
+        36
+      ],
+      "twin_packing_optimum": 4,
+      "blowup_order": 41,
+      "blowup_omega_at_most": 5,
+      "blowup_alpha_at_most": 4
+    },
+    {
+      "q": 101,
+      "k": 6,
+      "edges": 2525,
+      "num_K_km1": 36360,
+      "num_K_k": 0,
+      "num_indep_km1": 36360,
+      "num_indep_k": 0,
+      "edges_not_in_K_km1": 0,
+      "omega": 5,
+      "alpha": 5,
+      "optimal_S_example": [
+        56,
+        88,
+        90,
+        98,
+        100
+      ],
+      "twin_packing_optimum": 5,
+      "blowup_order": 106,
+      "blowup_omega_at_most": 6,
+      "blowup_alpha_at_most": 5
+    }
+  ],
+  "k5_interval": {
+    "R55_range_external": [
+      43,
+      46
+    ],
+    "R65_lower_external": 59,
+    "difference_at_least": 13,
+    "ratio_at_least": "59/46",
+    "ratio_at_least_decimal": 1.2826086956521738,
+    "generic_linear_guarantee_2k_minus_2": 8
+  }
+}
+MAIN OK
+P37 brute-force: omega=alpha=4, 555 K4s, every edge in a K4
+P101 Bron-Kerbosch: 36360 maximal cliques, max size 5, 36360 maximal K5s cover all 2525 edges; complement iso x->2x
+blow-up P37: order 41, omega=5, alpha=4 -> (6,5)-graph, R(6,5) >= 42 (known, not improved)
+blow-up P101: order 106, omega=6, alpha=5 -> (7,6)-graph, R(7,6) >= 107 (known, not improved)
+k=5: R(6,5)-R(5,5) >= 13, ratio >= 59/46 = 1.2826086956521738
+negative controls: tampered graph and non-independent S detected
+VERIFY OK
